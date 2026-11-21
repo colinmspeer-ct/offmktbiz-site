@@ -1,0 +1,4 @@
+/inventory /inventory-stats 301
+/industries/pest-control /industries/pest-control-businesses-for-sale 301
+/industries/pest-control/* /industries/pest-control-businesses-for-sale 301
+/industries/pest-control-businesses-for-sale/* /industries/pest-control-businesses-for-sale 301

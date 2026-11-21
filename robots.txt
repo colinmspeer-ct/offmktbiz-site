@@ -1,0 +1,19 @@
+User-Agent: *
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: ClaudeBot
+User-Agent: Claude-User
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: Bingbot
+User-Agent: Googlebot
+Allow: /
+Disallow: /deck
+Disallow: /admin
+Disallow: /login
+Disallow: /api
+
+Sitemap: https://offmktbiz.com/sitemap.xml
