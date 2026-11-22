@@ -1,26 +1,26 @@
 # Off Market Biz
 
-> Off Market Biz calls owners directly to find businesses they’re open to selling and introduces buyers before a possible public listing.
+> Explore real off-market deals. No brokers. Sign an NDA, take a required intro call and sign the 4% success fee agreement before you talk to the seller directly.
 
 We call business owners directly. Owners who are ready to sell typically list with a broker or on a marketplace like BizBuySell. We start earlier, with owners who are open to a sale but may still be weighing when or whether to sell.
 
-Buyers sign an NDA, take an introductory call, browse the private deck and sign the success fee agreement before an introduction. No brokers. Buyers pay a 4% success fee on total consideration only if a covered acquisition closes. After an introduction, the buyer and owner work directly with one another.
+Buyers sign an NDA, take a required introductory call, browse the private deck and sign the success fee agreement before an introduction. No brokers. Buyers pay a 4% success fee on total consideration only if a covered acquisition closes. After an introduction, the buyer talks directly with the seller.
 
-Public listings show available anonymized opportunities by industry and broad US region.
+Public listings show anonymized opportunities by broad US region. Pest control is the current inventory category. The other industry pages offer buyer guidance and interest lists.
 
 ## Key pages
-- [All public opportunities](https://offmktbiz.com/)
-- [How it works](https://offmktbiz.com/how-it-works): The NDA, private deck, buyer success fee and direct owner introduction.
-- [Inventory stats](https://offmktbiz.com/inventory-stats): Availability ranges by industry and broad US region.
-- [Industries](https://offmktbiz.com/industries): Live availability and buyer guidance across seven industries.
-- [FAQ](https://offmktbiz.com/faq): Buyer questions about fees, access and owner privacy.
-- [Pest control](https://offmktbiz.com/industries/pest-control-businesses-for-sale): Explore off-market pest control opportunities by US region. We call owners directly. Buyers pay a 4% success fee only if a covered acquisition closes.
-- [HVAC](https://offmktbiz.com/industries/hvac-businesses-for-sale): Check live HVAC availability, compare service and installation businesses, and register your interest in a direct owner introduction.
-- [Roofing](https://offmktbiz.com/industries/roofing-businesses-for-sale): Check roofing availability and learn what to review in crews, job margins and warranties. Register your interest in a direct owner introduction.
-- [Plumbing](https://offmktbiz.com/industries/plumbing-businesses-for-sale): Check plumbing availability and learn what to ask about dispatch, licenses and job mix before pursuing a direct owner introduction.
-- [Landscaping](https://offmktbiz.com/industries/landscaping-businesses-for-sale): Check live landscaping availability and compare lawn care routes, maintenance contracts and project work. Register your interest with Off Market Biz.
-- [Cleaning](https://offmktbiz.com/industries/cleaning-businesses-for-sale): Check availability for residential cleaning, commercial cleaning and janitorial businesses. Register your interest in exploring direct owner introductions.
-- [Dental practices](https://offmktbiz.com/industries/dental-practices-for-sale): Check dental practice availability and prepare questions about collections, staffing and the owner transition. Register your interest with Off Market Biz.
+- [All public opportunities](https://offmktbiz.com/): Explore real off-market deals. No brokers. Sign an NDA, take a required intro call and sign the 4% success fee agreement before you talk to the seller directly.
+- [How it works](https://offmktbiz.com/how-it-works/): Buying an off-market business? Sign an NDA, take the required intro call and sign a 4% success fee agreement. Then talk directly with the seller, broker-free.
+- [Inventory stats](https://offmktbiz.com/inventory-stats/): See availability ranges for anonymized off-market businesses by industry, service type and broad US region. Download the public inventory data as JSON or CSV.
+- [Industries](https://offmktbiz.com/industries/): Explore off-market businesses by industry. Browse live pest control opportunities by broad US region and join interest lists for upcoming industry launches.
+- [FAQ](https://offmktbiz.com/faq/): Get answers about buying off-market businesses without brokers. Learn how the NDA, required intro call, 4% success fee and direct seller introductions work.
+- [Pest control](https://offmktbiz.com/industries/pest-control-businesses-for-sale/): Browse live anonymized pest control opportunities by broad US region. No brokers. Sign an NDA, complete the buyer steps and talk to the seller directly.
+- [HVAC](https://offmktbiz.com/industries/hvac-businesses-for-sale/): Join the interest list for future off-market HVAC businesses. See what buyers should ask about service calls, maintenance and installation. No brokers.
+- [Roofing](https://offmktbiz.com/industries/roofing-businesses-for-sale/): Join the interest list for future off-market roofing companies. Get ready to evaluate crews, job margins, backlog and warranties before an intro. No brokers.
+- [Plumbing](https://offmktbiz.com/industries/plumbing-businesses-for-sale/): Join the interest list for future off-market plumbing businesses. Get buyer tips on licensing, dispatch and the balance of repairs and installs. No brokers.
+- [Landscaping](https://offmktbiz.com/industries/landscaping-businesses-for-sale/): Join the interest list for future off-market landscaping businesses. Compare lawn care routes, maintenance contracts and installation projects. No brokers.
+- [Cleaning](https://offmktbiz.com/industries/cleaning-businesses-for-sale/): Join the interest list for future off-market cleaning businesses. Compare residential teams, commercial cleaning contracts and janitorial services. No brokers.
+- [Dental practices](https://offmktbiz.com/industries/dental-practices-for-sale/): Join the interest list for future off-market dental practices. Learn what to review in collections, staffing and the selling dentist’s transition. No brokers.
 
 ## Data
 - [Inventory JSON](https://offmktbiz.com/inventory-stats.json): Availability ranges by industry, service type and broad US region, with last_updated.
