@@ -24,7 +24,11 @@
       section.setAttribute("aria-labelledby", "deal-flow-title");
       var dmLink = '<a href="https://x.com/breaking_boring" target="_blank" rel="noopener">DM @breaking_boring on X</a>';
       section.innerHTML = `
-        <h2 id="deal-flow-title">How Free Off-Market Deal Flow Works</h2>
+        <h2 id="deal-flow-title">How Free Off-Market Buyer Matching Works</h2>
+        <div class="deal-flow-intro">
+          <p>OffMktBiz is a free buyer-matching network. Share a broad request to find buyers interested in a type of business in a state or region. You’re not advertising a specific business for sale.</p>
+          <p><strong>Example request:</strong> Looking for buyers interested in a [industry] business in [state/region] — [$0–$1M / $1M+].</p>
+        </div>
         <div class="deal-flow-body">
           <div class="deal-flow-intro">
             <p>There are two main ways to find off-market businesses: <strong>cold calling</strong> and <strong>cold emailing</strong>.</p>
@@ -35,7 +39,7 @@
             <li class="surface"><strong>Reach out to owners</strong> and find out who’s open to a conversation.</li>
             <li class="surface">You don’t need a deal <strong>under contract</strong> and you don’t need to close it yourself.</li>
             <li class="surface"><strong>Keep owner details strictly private</strong> in your own spreadsheet so nothing is lost.</li>
-            <li class="surface"><strong>Submit only ultra-broad snapshots</strong> (region or state, industry, and a wide revenue band like $0–$1M or $1M+), ideally with a quick written OK from the owner. Never include business names, cities, counties, addresses, exact revenue, or contact info.</li>
+            <li class="surface"><strong>Request buyers with an ultra-broad snapshot</strong> (region or state, industry, and a wide revenue band like $0–$1M or $1M+), ideally with a quick written OK from the owner. Never include business names, cities, counties, addresses, exact revenue, or contact info.</li>
             <li class="surface">When a buyer wants an intro, <strong>get the owner’s OK and put an NDA in place</strong> before sharing anything identifying.</li>
           </ol>
           <div class="owner-consent">
@@ -50,8 +54,8 @@
           </aside>
         </div>
         <div class="button-row">
-          <a class="button gold" href="${SUBMIT_HREF}">Submit a Broad Snapshot →</a>
-          <a class="button outline browse-deals" href="/industries/">Browse Deal Flow ↓</a>
+          <a class="button gold" href="${SUBMIT_HREF}">Submit a Buyer Request →</a>
+          <a class="button outline browse-deals" href="/industries/">Browse Buyer-Match Snapshots ↓</a>
           <a class="button outline" href="/how-it-works/">Read Full Guide</a>
           <a href="/inventory-stats/">Inventory stats</a>
           ${dmLink}
@@ -70,6 +74,13 @@
     });
     var listings = heading && heading.parentElement;
     if (listings && !listings.id) listings.id = "deal-flow";
+    if (heading && !document.getElementById("buyer-match-note")) {
+      var note = document.createElement("p");
+      note.id = "buyer-match-note";
+      note.className = "buyer-match-note";
+      note.textContent = "These broad buyer-match snapshots gauge preliminary buyer interest. They’re not formal listings for sale.";
+      heading.insertAdjacentElement("afterend", note);
+    }
     var browse = main.querySelector("#submit-deal-cta .browse-deals");
     if (browse) browse.href = listings ? "#" + listings.id : "/industries/";
 
@@ -78,7 +89,7 @@
       var cta = document.createElement("a");
       cta.className = "button gold";
       cta.href = SUBMIT_HREF;
-      cta.textContent = LINK_TEXT;
+      cta.textContent = "Submit a Buyer Request";
       buttonRow.appendChild(cta);
     }
   }
