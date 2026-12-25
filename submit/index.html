@@ -60,14 +60,14 @@
     <div class="public-intro workspace-hero">
       <h1>Submit an anonymized off-market deal</h1>
       <p>Free to post. You do not need the deal under contract, and you do not need to close it yourself.</p>
-      <p>Do not advertise what or who the business is. Do not submit owner contact info, business name, phone number, email, or exact street address or city. Just share the rough details the owner gave you plus the state or general area.</p>
+      <p>Do not advertise what or who the business is. Do not submit owner contact info, business name, phone number, email, city, county, or street address. Just share the rough details the owner gave you plus a broad state or region.</p>
     </div>
 
     <section class="public-section">
       <h2>What to send</h2>
       <ul class="submit-rules">
-        <li class="surface">Share industry, rough financials if you have them, and how interested the owner seemed.</li>
-        <li class="surface">Use a state or general area such as Texas, Eastern PA, or Southeast. No exact city or street address.</li>
+        <li class="surface">Share industry, a broad revenue band if you have one, and how interested the owner seemed. Do not enter exact financials.</li>
+        <li class="surface">Use a broad state or region such as Texas, Eastern PA, or Southeast. No city, county, or street address.</li>
         <li class="surface">Keep names, phone numbers, emails, and other private owner details out of this form.</li>
       </ul>
     </section>
@@ -109,25 +109,44 @@
 
         <div class="field">
           <label for="state_or_area">State or general area <span aria-hidden="true">*</span></label>
-          <input id="state_or_area" name="state_or_area" type="text" maxlength="120" required placeholder="Texas, Eastern PA, Southeast"/>
-          <p class="hint" id="state-hint">State or general area only. Do not enter an exact city or street address.</p>
+          <input id="state_or_area" name="state_or_area" type="text" maxlength="120" required placeholder="Texas, Eastern PA, Southeast" aria-describedby="state-hint"/>
+          <p class="hint" id="state-hint">Broad state or region only. Do not enter a city, county, or address.</p>
         </div>
 
         <div class="submit-grid-2">
           <div class="field">
             <label for="annual_revenue">Annual revenue</label>
-            <input id="annual_revenue" name="annual_revenue" type="text" maxlength="120" placeholder="$600k/yr (estimate)"/>
+            <select id="annual_revenue" name="annual_revenue">
+              <option value="Prefer not to say">Prefer not to say</option>
+              <option>Under $1M</option>
+              <option>$1M–$3M</option>
+              <option>$3M+</option>
+            </select>
+            <p class="hint">Broad band only. Do not enter an exact revenue figure.</p>
           </div>
           <div class="field">
             <label for="annual_profit_sde">Annual profit / SDE</label>
-            <input id="annual_profit_sde" name="annual_profit_sde" type="text" maxlength="120" placeholder="$150k/yr (estimate)"/>
+            <select id="annual_profit_sde" name="annual_profit_sde">
+              <option value="Prefer not to say">Prefer not to say</option>
+              <option>Under $250k</option>
+              <option>$250k–$1M</option>
+              <option>$1M+</option>
+            </select>
+            <p class="hint">Broad band only. Do not enter an exact profit figure.</p>
           </div>
         </div>
 
         <div class="submit-grid-2">
           <div class="field">
             <label for="asking_price">Asking price</label>
-            <input id="asking_price" name="asking_price" type="text" maxlength="120" placeholder="Seller didn't say"/>
+            <select id="asking_price" name="asking_price">
+              <option value="Prefer not to say">Prefer not to say</option>
+              <option>Seller didn't say</option>
+              <option>Under $1M</option>
+              <option>$1M–$3M</option>
+              <option>$3M+</option>
+            </select>
+            <p class="hint">Broad band only. Do not enter an exact asking price.</p>
           </div>
           <div class="field">
             <label for="owner_interest_level">Owner interest level</label>
@@ -159,6 +178,11 @@
         </div>
 
         <div class="checkbox-row">
+          <input id="submitter_anonymized_confirmed" name="submitter_anonymized_confirmed" type="checkbox" required/>
+          <label for="submitter_anonymized_confirmed">I will NOT include any business name, exact location, or owner contact info, and I confirm I either have the owner's permission to share a general anonymized summary or am submitting a broad market/demand note only.</label>
+        </div>
+
+        <div class="checkbox-row">
           <input id="submitter_spreadsheet_confirmed" name="submitter_spreadsheet_confirmed" type="checkbox"/>
           <label for="submitter_spreadsheet_confirmed">I saved the owner's private contact details in my own spreadsheet so I don't lose them.</label>
         </div>
@@ -182,6 +206,10 @@
         </div>
       </div>
     </section>
+
+    <aside class="submit-disclaimer" role="note">
+      <p>Not legal, tax, financial, investment, or brokerage advice. OffMktBiz is a free informational/networking hub — not a licensed business broker, real estate broker, or SEC broker-dealer, and takes no transaction fees. Not an offer to sell, buy, or solicit any business or security. Submitters and buyers are solely responsible for owner permissions, NDAs, outreach compliance (DNC/TCPA/CAN-SPAM), and federal/state licensing (including CA, FL, MI, MN, SD, WI, IL/NV registration, real-estate/lease triggers, and Exchange Act §15(b)(13)).</p>
+    </aside>
   </main>
 
   <footer class="site-footer">
@@ -259,6 +287,11 @@
           return;
         }
 
+        if (!form.elements.submitter_anonymized_confirmed.checked) {
+          showError("Please confirm you will not include a business name, exact location, or owner contact info.");
+          return;
+        }
+
         setSubmitting(true);
 
         fetch(ENDPOINT, {
@@ -291,6 +324,10 @@
           .finally(function () {
             setSubmitting(false);
           });
+      });
+
+      form.elements.submitter_anonymized_confirmed.addEventListener("change", function () {
+        if (form.elements.submitter_anonymized_confirmed.checked) clearError();
       });
 
       anotherBtn.addEventListener("click", function () {

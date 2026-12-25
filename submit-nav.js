@@ -23,7 +23,7 @@
       section.className = "public-section surface submit-home-cta";
       section.innerHTML =
         "<h2>Have an off-market deal to share?</h2>" +
-        "<p>Free to post. You do not need the deal under contract, and you do not need to close it yourself. Share rough details and a state or general area only — never the business name, owner contact info, or exact address.</p>" +
+        "<p>Free to post. You do not need the deal under contract, and you do not need to close it yourself. Share rough details and a broad state or region only — never the business name, owner contact info, city, county, or address.</p>" +
         '<p><a class="button gold" href="/submit/">Submit a Deal</a></p>';
 
       var firstSection = main.querySelector(".public-section");
