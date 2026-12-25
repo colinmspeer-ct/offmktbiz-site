@@ -14,6 +14,7 @@ Public listings show anonymized opportunities by broad US region. Pest control i
 - [Inventory stats](https://offmktbiz.com/inventory-stats/): See availability ranges for anonymized off-market businesses by industry, service type and broad US region. Download the public inventory data as JSON or CSV.
 - [Industries](https://offmktbiz.com/industries/): Explore off-market businesses by industry. Browse live pest control opportunities by broad US region and join interest lists for upcoming industry launches.
 - [FAQ](https://offmktbiz.com/faq/): Get answers about buying off-market businesses without brokers. Learn how the NDA, required intro call, 4% success fee and direct seller introductions work.
+- [Submit a Deal](https://offmktbiz.com/submit/): Free to post an anonymized off-market deal. Share rough details and a state or general area only. Do not include the business name, owner contact info, or exact address.
 - [Pest control](https://offmktbiz.com/industries/pest-control-businesses-for-sale/): Browse live anonymized pest control opportunities by broad US region. No brokers. Sign an NDA, complete the buyer steps and talk to the seller directly.
 - [HVAC](https://offmktbiz.com/industries/hvac-businesses-for-sale/): Join the interest list for future off-market HVAC businesses. See what buyers should ask about service calls, maintenance and installation. No brokers.
 - [Roofing](https://offmktbiz.com/industries/roofing-businesses-for-sale/): Join the interest list for future off-market roofing companies. Get ready to evaluate crews, job margins, backlog and warranties before an intro. No brokers.
@@ -30,3 +31,4 @@ The aggregate data is licensed CC BY 4.0. Cite Off Market Biz inventory stats wi
 
 ## Contact
 - [Request access and an introductory call](https://offmktbiz.com/#access).
+- [Submit an anonymized deal](https://offmktbiz.com/submit/).
